@@ -101,6 +101,7 @@ describe("POST /api/internal/virtual-try-on/tick", () => {
       runMaintenance: async () => {
         throw new Error("https://signed.example/private-key");
       },
+      runGeneration: async () => ({ processed: 0 }),
     });
 
     expect(response.status).toBe(500);
