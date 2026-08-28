@@ -13,6 +13,10 @@ export const guideSlugs = [
   "choose-background-for-clothing-video",
   "choose-clothing-video-cover-image",
   "when-to-reshoot-clothing-photos",
+  "ai-clothing-video-for-shopify-product-pages",
+  "ai-clothing-video-for-tiktok-reels",
+  "clothing-product-launch-video-from-photos",
+  "clothing-product-video-for-marketplaces",
 ] as const;
 
 export type GuideSlug = (typeof guideSlugs)[number];
@@ -1847,6 +1851,558 @@ export const guideArticles = {
       ctaTitle: "每个计划视角现在都有证据了吗？",
       ctaBody: "上传修正后的同款素材组，用一条低风险 8 秒试用视频确认重拍确实补上了缺口。",
       ctaLabel: "测试修正后的素材组",
+    },
+  },
+  "ai-clothing-video-for-shopify-product-pages": {
+    slug: "ai-clothing-video-for-shopify-product-pages",
+    parentHref: "/three-images-to-clothing-video",
+    ctaHref: "/workspace?mode=trial&preset=minimal_studio",
+    relatedSlugs: [
+      "choose-clothing-video-length",
+      "choose-clothing-video-aspect-ratio",
+    ],
+    imageSrc: "/demo/cases/burgundy-midi-dress/minimal-studio-poster.webp",
+    en: {
+      metadataTitle: "AI clothing video for Shopify product pages | AI Clothes Video",
+      title: "How to create a clothing product video for a Shopify product page",
+      description: "Turn three matched clothing images into a product-page video. Plan a focused first version, choose its length and aspect ratio, and review garment facts before publishing on Shopify.",
+      eyebrow: "Seller guide · Shopify product video",
+      directAnswer: "Start with one sellable SKU and three matched images: front, back, and detail. Use them to create a focused 8-second first version, review it against the source images, then choose a longer format only when the product page needs more buyer questions answered.",
+      imageAlt: "Poster frame from a real 8-second minimal-studio clothing product video workflow",
+      imageCaption: "A real 8-second workflow result built from a matched clothing source set. Review the complete video against the source images before placing it on a live product page.",
+      parentLabel: "See how three matched images become a clothing product video",
+      sections: [
+        {
+          heading: "Start with the job of the Shopify product page",
+          paragraphs: [
+            ["A useful product-page video does not need to behave like a campaign film. Its first job is to help a buyer inspect one real garment: its silhouette, visible construction, selected details, and how those facts remain consistent in motion."],
+            ["AI Clothes Video turns a matched source set into one complete video task. The ", { href: "/three-images-to-clothing-video", label: "three-image clothing video workflow" }, " assigns evidence roles before shot selection, so style choices cannot silently introduce an unsupported back, detail, or turn."],
+          ],
+          bullets: [
+            "Show one SKU and one product question at a time.",
+            "Keep motion restrained enough for buyers to inspect the garment.",
+            "Use the product images, video, title, and variant selection to describe the same item.",
+          ],
+        },
+        {
+          heading: "Prepare three images that can support the planned shots",
+          paragraphs: [
+            ["Use clear front, back, and detail images of the same garment for the recommended public workflow. They are not three interchangeable uploads: each one defines which product facts a shot may show."],
+            ["Place the images side by side before uploading. Compare color, silhouette, print position, trim, hardware, and production version. If they conflict, resolve the source set first instead of asking a prompt to merge the differences."],
+          ],
+          table: {
+            headers: ["Source role", "Useful product-page evidence", "Unsupported without it"],
+            rows: [
+              ["Front image", "Front silhouette, neckline, visible print", "Real back construction"],
+              ["Back image", "Back seams, closures, vents, graphics", "Angles between unprovided views"],
+              ["Detail image", "Visible fabric, cuff, collar, trim", "Hidden texture or construction"],
+            ],
+          },
+        },
+        {
+          heading: "Build the first version around one buyer question",
+          paragraphs: [
+            ["An 8-second first version is the lowest-cost way to evaluate whether the selected images and shot are useful together. It can answer one focused question, such as the front silhouette or a visible construction detail, before you commit to a longer sequence."],
+            ["Use the ", { href: "/guides/choose-clothing-video-length", label: "clothing product video length guide" }, " to decide whether a second, third, or fourth 8-second shot adds a distinct buyer answer. More duration is not automatically more useful."],
+          ],
+          numberedItems: [
+            "Name the buyer question the first shot should answer.",
+            "Choose a source image that visibly contains that evidence.",
+            "Use a low-risk preset and restrained camera movement.",
+            "Compare the complete result with all three source images.",
+            "Add another shot only when it communicates a different supported fact.",
+          ],
+        },
+        {
+          heading: "Fit the video to its real product-page placement",
+          paragraphs: [
+            ["Choose the aspect ratio after identifying where the video will appear in your theme. A tall mobile media block, square gallery tile, and wide content section create different crop and safe-area pressure."],
+            ["The ", { href: "/guides/choose-clothing-video-aspect-ratio", label: "9:16, 1:1, and 16:9 comparison" }, " explains how to protect garment details and preview interface overlays. Test the actual theme and device instead of assuming one format fits every storefront."],
+          ],
+        },
+        {
+          heading: "Review product accuracy before publishing",
+          paragraphs: [
+            ["Automatic QA can identify some visible failures, but the merchant still decides whether the video accurately represents the listing. Watch the complete file at normal speed and inspect several paused frames at full resolution."],
+            ["Check silhouette, color, print placement, closures, cuffs, hems, continuity, crop, and the selected cover. Use the ", { href: "/guides/review-clothing-video-before-publishing", label: "AI clothing video publishing checklist" }, " before placing the result on a live Shopify product page."],
+          ],
+        },
+      ],
+      relatedHeading: "Plan the first product-page version",
+      ctaTitle: "Have three matched images for one Shopify product?",
+      ctaBody: "Upload the front, back, and detail images, then create one low-risk 8-second trial before planning a longer product-page video.",
+      ctaLabel: "Create a Shopify product video trial",
+    },
+    "zh-CN": {
+      metadataTitle: "Shopify 服装商品图生成视频指南｜AI Clothes Video",
+      title: "如何用三张服装图制作 Shopify 商品页视频？",
+      description: "用三张同款服装图制作 Shopify 商品页视频：规划聚焦首版、选择时长与画幅，并在发布前核对服装商品事实。",
+      eyebrow: "卖家指南 · Shopify 商品视频",
+      directAnswer: "从一个在售 SKU 和三张同款素材开始：正面、背面和细节图。先生成一条聚焦的 8 秒首版，与源图核对后，再根据商品页需要回答的买家问题决定是否增加时长。",
+      imageAlt: "真实 8 秒极简棚拍服装商品视频工作流封面帧",
+      imageCaption: "一组同款服装素材生成的真实 8 秒工作流结果。放到在线商品页前，仍需把完整视频与源图片逐项核对。",
+      parentLabel: "了解三张同款图片如何生成服装商品视频",
+      sections: [
+        {
+          heading: "先明确 Shopify 商品页需要视频完成什么任务",
+          paragraphs: [
+            ["有效的商品页视频不需要模仿品牌广告片。它的首要任务是帮助买家核对一件真实服装，包括版型、可见结构、关键细节，以及这些商品事实在运动中是否保持一致。"],
+            ["AI Clothes Video 把一组同款素材处理为一个完整视频任务。", { href: "/three-images-to-clothing-video", label: "三张服装图生成视频流程" }, "会先给素材分配证据角色，再选择镜头，避免风格偏好偷偷引入没有依据的背面、细节或转身。"],
+          ],
+          bullets: [
+            "一次只展示一个 SKU，并回答一个明确商品问题。",
+            "镜头运动应克制到足以让买家检查服装。",
+            "商品图、视频、标题和变体选择必须描述同一件商品。",
+          ],
+        },
+        {
+          heading: "准备能够支持计划镜头的三张素材",
+          paragraphs: [
+            ["公开推荐流程使用同一件服装的清晰正面、背面和细节图。它们不是三个可以随意互换的上传位置，每张图都决定镜头能够展示哪些商品事实。"],
+            ["上传前把三张图片并排，检查颜色、版型、印花位置、辅料、五金和生产版本。如果素材彼此冲突，应先修正素材组，不要让提示词强行合并差异。"],
+          ],
+          table: {
+            headers: ["素材角色", "适合商品页展示的证据", "缺少时不能支持"],
+            rows: [
+              ["正面图", "正面版型、领口、可见印花", "真实背面结构"],
+              ["背面图", "背部接缝、开合、开衩、图案", "未提供视角之间的连续角度"],
+              ["细节图", "已拍到的面料、袖口、领口、辅料", "隐藏纹理或工艺"],
+            ],
+          },
+        },
+        {
+          heading: "让首版视频只回答一个买家问题",
+          paragraphs: [
+            ["先做 8 秒版本，是判断素材与镜头能否配合的最低成本方式。它可以先回答一个聚焦问题，例如正面版型或一个真实可见的结构细节，再决定是否扩展成更长序列。"],
+            ["参考", { href: "/guides/choose-clothing-video-length", label: "服装商品视频时长选择指南" }, "，判断第二、第三或第四个 8 秒镜头是否真的增加了新的买家答案。视频更长，不代表商品信息一定更有效。"],
+          ],
+          numberedItems: [
+            "写明第一个镜头需要回答的买家问题。",
+            "选择一张确实包含对应证据的素材图。",
+            "使用低风险风格和克制的镜头运动。",
+            "把完整生成结果与三张源图逐项核对。",
+            "只有新镜头能展示另一项有依据的事实时才增加时长。",
+          ],
+        },
+        {
+          heading: "根据真实商品页位置选择视频画幅",
+          paragraphs: [
+            ["先确认视频在主题中的实际展示位置，再选择画幅。竖屏移动端媒体区、方形商品图库和横向内容区，对裁切与安全区域的压力并不相同。"],
+            ["", { href: "/guides/choose-clothing-video-aspect-ratio", label: "9:16、1:1 与 16:9 画幅对比" }, "说明了如何保护服装细节和预览界面遮挡。应在真实主题和设备中测试，不要假设一种格式适合所有店铺。"],
+          ],
+        },
+        {
+          heading: "发布前核对商品准确性",
+          paragraphs: [
+            ["自动质检能够发现一部分可见问题，但商家仍需判断视频是否准确代表商品详情。请按正常速度观看完整文件，并暂停若干帧按完整分辨率检查。"],
+            ["核对版型、颜色、印花位置、开合、袖口、下摆、连续性、裁切和封面。把成片放到 Shopify 在线商品页前，执行", { href: "/guides/review-clothing-video-before-publishing", label: "AI 服装视频发布检查清单" }, "。"],
+          ],
+        },
+      ],
+      relatedHeading: "继续规划商品页首版视频",
+      ctaTitle: "已经准备好一个 Shopify 商品的三张同款图片了吗？",
+      ctaBody: "上传正面、背面和细节图，先生成一条低风险 8 秒试用视频，再规划更长的商品页版本。",
+      ctaLabel: "生成 Shopify 商品视频试用版",
+    },
+  },
+  "ai-clothing-video-for-tiktok-reels": {
+    slug: "ai-clothing-video-for-tiktok-reels",
+    parentHref: "/three-images-to-clothing-video",
+    ctaHref: "/workspace?mode=trial&preset=minimal_studio",
+    relatedSlugs: [
+      "choose-clothing-video-aspect-ratio",
+      "choose-clothing-video-length",
+    ],
+    imageSrc: "/demo/cases/burgundy-midi-dress/virtual-try-on-homepage-8s-poster.webp",
+    en: {
+      metadataTitle: "AI clothing video for TikTok and Instagram Reels | AI Clothes Video",
+      title: "How to create an AI clothing video for TikTok and Instagram Reels",
+      description: "Plan a clothing video for TikTok or Instagram Reels from three matched product images. Keep the garment recognizable, test one 8-second shot, protect vertical crops, and review the real post preview.",
+      eyebrow: "Seller guide · Social product video",
+      directAnswer: "Start with one SKU and one buyer question. Use matched front, back, and detail images to create a restrained 8-second first version, then preview the complete vertical post before adding more shots or stronger scene direction.",
+      imageAlt: "Poster frame from an approved 8-second front-facing clothing video workflow",
+      imageCaption: "This approved 8-second workflow excerpt keeps the adult model and garment front-facing. It does not prove that unsupported turns, scenes, or platform outcomes are available.",
+      parentLabel: "See how three matched images define available clothing shots",
+      sections: [
+        {
+          heading: "Make the garment recognizable before adding atmosphere",
+          paragraphs: [
+            ["A social product video still needs to identify the item being sold. Open with a readable silhouette, visible color, and one supported feature instead of hiding the garment behind rapid cuts or an invented location."],
+            ["The ", { href: "/three-images-to-clothing-video", label: "three-image clothing video workflow" }, " assigns front, back, and detail evidence before style affects the shot. That boundary matters even when the destination is a short-form feed."],
+          ],
+          bullets: [
+            "Use one SKU and one visible product claim in the opening shot.",
+            "Keep text, controls, and crop away from important garment details.",
+            "Treat music, captions, and publishing copy as later channel work, not source evidence.",
+          ],
+        },
+        {
+          heading: "Validate one 8-second information task first",
+          paragraphs: [
+            ["An 8-second first version lets you inspect whether the chosen image, preset, and motion communicate one useful fact. A longer sequence is justified only when each additional shot answers another buyer question."],
+            ["Use the ", { href: "/guides/choose-clothing-video-length", label: "clothing video length guide" }, " to decide whether 16, 24, or 32 seconds adds supported information instead of repetition."],
+          ],
+          numberedItems: [
+            "Name the single product fact the first shot should show.",
+            "Choose the source image that visibly proves it.",
+            "Generate with restrained motion and review the complete result.",
+            "Add another shot only when a different source image supports it.",
+          ],
+        },
+        {
+          heading: "Check the vertical crop in the real post preview",
+          paragraphs: [
+            ["A 9:16 canvas can suit a vertical feed, but the garment still needs breathing room around the neckline, sleeves, hem, and any visible print. Interface overlays and device crops vary, so inspect the actual draft instead of trusting the export alone."],
+            ["Compare the ", { href: "/guides/choose-clothing-video-aspect-ratio", label: "9:16, 1:1, and 16:9 composition trade-offs" }, " before locking the source crop."],
+          ],
+        },
+        {
+          heading: "Do not invent a lifestyle scene the images cannot support",
+          paragraphs: [
+            ["A social destination does not authorize a cafe, street, beach, model turn, or other unprovided scene. Without scene evidence, use a restrained product treatment. Without verified model views, do not request a turn."],
+            ["Use the ", { href: "/guides/choose-background-for-clothing-video", label: "clean versus lifestyle background guide" }, " to separate presentation choices from garment evidence."],
+          ],
+        },
+        {
+          heading: "Review the post as a product claim",
+          paragraphs: [
+            ["Compare stable frames with all three source images, then inspect crop, cover, captions, audio, and the platform's current publishing requirements. AI Clothes Video does not publish to TikTok or Instagram and cannot guarantee reach or approval."],
+          ],
+        },
+      ],
+      relatedHeading: "Prepare a focused social first version",
+      ctaTitle: "Have three matched images for one social product test?",
+      ctaBody: "Create one low-risk 8-second trial, review the vertical composition, and add more shots only when the source set supports them.",
+      ctaLabel: "Create an 8-second social trial",
+    },
+    "zh-CN": {
+      metadataTitle: "TikTok 和 Reels 服装商品图生成视频指南｜AI Clothes Video",
+      title: "如何用三张服装图制作 TikTok 和 Reels 短视频？",
+      description: "用三张同款商品图规划 TikTok 或 Instagram Reels 服装视频：保持商品可识别，先测试一个 8 秒镜头，保护竖屏构图并检查真实发布预览。",
+      eyebrow: "卖家指南 · 社媒商品视频",
+      directAnswer: "从一个 SKU 和一个买家问题开始。使用同款正面、背面和细节图生成克制的 8 秒首版，检查完整竖屏预览后，再决定是否增加镜头或更强的场景表达。",
+      imageAlt: "通过复核的成人正面 8 秒服装视频工作流封面帧",
+      imageCaption: "这段通过复核的 8 秒工作流片段保持成人模特与服装正面展示，不代表未获素材支持的转身、场景或平台效果也可实现。",
+      parentLabel: "了解三张同款图片如何限定可用服装镜头",
+      sections: [
+        {
+          heading: "先让商品可识别，再增加氛围",
+          paragraphs: [
+            ["社媒商品视频首先仍要让买家认出正在销售的服装。开场应保持版型、颜色和一个有依据的特征清楚可见，不要用快速切换或虚构地点遮住商品。"],
+            ["", { href: "/three-images-to-clothing-video", label: "三张服装图生成视频流程" }, "会在风格影响镜头前分配正面、背面和细节证据；即使发布到短视频信息流，这条边界也不能取消。"],
+          ],
+          bullets: [
+            "开场镜头只展示一个 SKU 和一个可见商品信息。",
+            "让文字、平台控件和裁切避开领口、袖口、印花与下摆。",
+            "音乐、字幕和发布文案属于后续渠道编辑，不是商品素材证据。",
+          ],
+        },
+        {
+          heading: "先验证一个 8 秒信息任务",
+          paragraphs: [
+            ["8 秒首版用于检查素材、风格和运动能否共同传达一个有效事实。只有后续镜头确实回答另一个买家问题时，更长序列才有意义。"],
+            ["使用", { href: "/guides/choose-clothing-video-length", label: "服装视频时长指南" }, "判断 16、24 或 32 秒是否增加了有依据的信息，而不是重复。"],
+          ],
+          numberedItems: [
+            "写明首个镜头要展示的单一商品事实。",
+            "选择一张确实包含该证据的素材。",
+            "使用克制运动生成并检查完整结果。",
+            "只有另一张素材支持新信息时才增加镜头。",
+          ],
+        },
+        {
+          heading: "在真实发布草稿中检查竖屏裁切",
+          paragraphs: [
+            ["9:16 可以适配竖屏信息流，但领口、袖子、下摆和可见印花周围仍要保留安全空间。平台控件和设备裁切会变化，应检查真实草稿，而不是只看导出文件。"],
+            ["确定源图裁切前，对比", { href: "/guides/choose-clothing-video-aspect-ratio", label: "9:16、1:1 与 16:9 的构图取舍" }, "。"],
+          ],
+        },
+        {
+          heading: "不要生成素材无法支持的生活方式场景",
+          paragraphs: [
+            ["社媒用途不等于可以凭空增加咖啡馆、街道、海边、模特转身或其他未提供场景。没有场景证据时采用克制商品展示；没有通过核验的模特视角时，不要求转身。"],
+            ["通过", { href: "/guides/choose-background-for-clothing-video", label: "干净背景与生活方式背景指南" }, "区分展示选择和商品证据。"],
+          ],
+        },
+        {
+          heading: "把发布内容当作商品陈述核对",
+          paragraphs: [
+            ["把稳定帧与三张源图逐项比较，再检查裁切、封面、字幕、音频和平台当前发布要求。AI Clothes Video 不会直接发布到 TikTok 或 Instagram，也不保证流量或审核结果。"],
+          ],
+        },
+      ],
+      relatedHeading: "继续准备聚焦的社媒首版",
+      ctaTitle: "已经准备好一个社媒测款 SKU 的三张同款图片了吗？",
+      ctaBody: "先生成一条低风险 8 秒试用视频，检查竖屏构图，再只为素材支持的信息增加镜头。",
+      ctaLabel: "生成 8 秒社媒试用版",
+    },
+  },
+  "clothing-product-launch-video-from-photos": {
+    slug: "clothing-product-launch-video-from-photos",
+    parentHref: "/three-images-to-clothing-video",
+    ctaHref: "/workspace?mode=trial&preset=minimal_studio",
+    relatedSlugs: ["check-clothing-images-match", "plan-clothing-video-shots"],
+    imageSrc: "/demo/cases/structured-blazer/front.webp",
+    en: {
+      metadataTitle: "Clothing product launch video from photos | AI Clothes Video",
+      title: "How to create a clothing product launch video from photos",
+      description: "Prepare a clothing product launch video from matched photos. Freeze the sellable SKU, verify front, back, and detail evidence, test one 8-second shot, and review the listing before launch.",
+      eyebrow: "Seller guide · New SKU launch",
+      directAnswer: "Create the video only after the sellable SKU is fixed. Verify one matched front, back, and detail set, use one buyer question to plan an 8-second first version, and expand only after the result still matches the product that will go live.",
+      imageAlt: "Synthetic front product image of a cobalt structured blazer prepared for controlled video testing",
+      imageCaption: "This cobalt blazer is a synthetic source-ready asset, not a customer case or a reviewed video output. Its front, back, and detail images define the facts a future launch video may show.",
+      parentLabel: "See how three matched product images define available shots",
+      sections: [
+        {
+          heading: "Freeze the sellable SKU before producing video",
+          paragraphs: [
+            ["Do not start batch video production while color, trim, hardware, print placement, or production version is still changing. The video should describe the item buyers can actually order, not an earlier sample."],
+            ["Record the SKU, colorway, sample version, launch destination, and first buyer question before selecting source images."],
+          ],
+          bullets: [
+            "Confirm the current sellable color and production version.",
+            "Separate materially different variants into their own source sets.",
+            "Hold video expansion when the listing images and physical sample disagree.",
+          ],
+        },
+        {
+          heading: "Build one traceable front, back, and detail set",
+          paragraphs: [
+            ["The ", { href: "/three-images-to-clothing-video", label: "three-image clothing video workflow" }, " uses explicit source roles rather than three arbitrary uploads. Each image must belong to the launch SKU and answer a different visible question."],
+            ["Run the ", { href: "/guides/check-clothing-images-match", label: "same-SKU image consistency checklist" }, " before generation. Compare silhouette, color, seams, print position, closures, buttons, and other trim side by side."],
+          ],
+        },
+        {
+          heading: "Reshoot missing product facts instead of prompting around them",
+          paragraphs: [
+            ["A clean re-export can fix file size, format, or excessive empty space. It cannot prove a missing back, covered closure, unreadable fabric detail, or conflicting production version."],
+            ["Use the ", { href: "/guides/when-to-reshoot-clothing-photos", label: "clothing photo reshoot decision guide" }, " to separate technical delivery problems from evidence gaps that need a new photograph."],
+          ],
+          table: {
+            headers: ["Issue", "Launch action", "Boundary"],
+            rows: [
+              ["Large file or wrong format", "Re-export the original", "Keep visible product detail"],
+              ["Missing or covered view", "Photograph the exact SKU again", "Do not generate the missing fact"],
+              ["Conflicting trim or color", "Confirm the sellable version", "Do not merge variants"],
+            ],
+          },
+        },
+        {
+          heading: "Plan one buyer question for the 8-second first version",
+          paragraphs: [
+            ["The first video does not need to summarize the entire launch. It needs to answer one useful question with evidence, such as the front silhouette, back closure, or one photographed detail."],
+            ["Use the ", { href: "/guides/plan-clothing-video-shots", label: "clothing product video shot-list guide" }, " to map each buyer question to a source image and restrained motion."],
+          ],
+          numberedItems: [
+            "Name the first buyer question.",
+            "Select the source image that proves the answer.",
+            "Generate one low-risk 8-second version.",
+            "Compare stable frames with the complete source set.",
+            "Add another shot only after the first version passes review.",
+          ],
+        },
+        {
+          heading: "Review the complete launch placement before going live",
+          paragraphs: [
+            ["Preview the final crop, cover, neighboring product images, title, selected variant, and full playback in the actual storefront. Confirm rights and product claims before publishing."],
+            ["A source-ready asset is not a finished result. The cobalt blazer shown here still needs generation and review before it can represent an approved launch video."],
+          ],
+        },
+      ],
+      relatedHeading: "Prepare the first launch version",
+      ctaTitle: "Is one sellable SKU and its three-image set ready?",
+      ctaBody: "Create one low-risk 8-second trial, compare it with the launch images, and expand only after the product facts remain accurate.",
+      ctaLabel: "Create the first launch video trial",
+    },
+    "zh-CN": {
+      metadataTitle: "服装新品商品图生成上架视频指南｜AI Clothes Video",
+      title: "如何用商品图制作服装新品上架视频？",
+      description: "用同款商品图准备服装新品上架视频：确认实际在售 SKU，核对正面、背面和细节证据，测试一个 8 秒镜头，并在上线前检查真实商品页。",
+      eyebrow: "卖家指南 · 新 SKU 上架",
+      directAnswer: "只有实际在售 SKU 确认后才开始制作视频。核对同款正面、背面和细节素材，用一个买家问题规划 8 秒首版；结果仍与即将上线的商品一致后，再扩展更多镜头。",
+      imageAlt: "为受控视频测试准备的钴蓝结构化西装合成正面商品图",
+      imageCaption: "这件钴蓝西装是合成 source-ready 素材，不是客户案例或已复核成片。其正面、背面和细节图决定未来上架视频能够展示哪些商品事实。",
+      parentLabel: "了解三张同款商品图如何决定可用镜头",
+      sections: [
+        {
+          heading: "先确认实际在售 SKU，再制作视频",
+          paragraphs: [
+            ["当色号、辅料、五金、印花位置或生产版本仍在变化时，不要开始批量生成。视频必须描述买家实际能够下单的商品，而不是更早的样衣。"],
+            ["选择素材前，先记录 SKU、色号、样衣版本、上架位置和首个买家问题。"],
+          ],
+          bullets: [
+            "确认当前在售颜色和生产版本。",
+            "存在实质差异的变体使用独立素材组。",
+            "商品图与实物样衣冲突时暂停扩展视频。",
+          ],
+        },
+        {
+          heading: "建立可追溯的正面、背面和细节素材组",
+          paragraphs: [
+            ["", { href: "/three-images-to-clothing-video", label: "三张服装图生成视频流程" }, "使用明确素材角色，而不是接收三张任意图片。每张图都必须属于即将上架的 SKU，并回答不同的可见问题。"],
+            ["生成前执行", { href: "/guides/check-clothing-images-match", label: "同款图片一致性清单" }, "，并排核对版型、颜色、接缝、印花位置、开合、纽扣和其他辅料。"],
+          ],
+        },
+        {
+          heading: "商品事实缺失时补拍，不用提示词绕过去",
+          paragraphs: [
+            ["重新导出可以解决文件过大、格式错误或留白过多，但不能证明缺失背面、被遮挡开合、看不清的面料细节或冲突的生产版本。"],
+            ["使用", { href: "/guides/when-to-reshoot-clothing-photos", label: "服装图片是否需要重拍的判断指南" }, "区分技术交付问题和必须重新拍摄的证据缺口。"],
+          ],
+          table: {
+            headers: ["问题", "上架处理", "边界"],
+            rows: [
+              ["文件过大或格式错误", "从原图重新导出", "保留可见商品细节"],
+              ["视角缺失或被遮挡", "重新拍摄准确 SKU", "不要生成缺失事实"],
+              ["辅料或颜色冲突", "确认实际在售版本", "不要合并不同变体"],
+            ],
+          },
+        },
+        {
+          heading: "用一个买家问题规划 8 秒首版",
+          paragraphs: [
+            ["首条视频不必概括整个新品上架，它只需要用真实证据回答一个有效问题，例如正面版型、背部开合或一个已拍摄细节。"],
+            ["使用", { href: "/guides/plan-clothing-video-shots", label: "服装商品视频分镜清单" }, "把每个买家问题对应到源图和克制运动。"],
+          ],
+          numberedItems: [
+            "写明首个买家问题。",
+            "选择能够证明答案的素材图。",
+            "生成一条低风险 8 秒版本。",
+            "把稳定帧与完整素材组核对。",
+            "首版通过复核后才增加镜头。",
+          ],
+        },
+        {
+          heading: "上线前检查完整商品页位置",
+          paragraphs: [
+            ["在真实店铺中预览最终裁切、封面、相邻商品图、标题、选中变体和完整播放效果，并在发布前确认授权与商品陈述。"],
+            ["source-ready 素材不是完成结果。这里展示的钴蓝西装仍需经过生成和复核，才能成为通过验收的新品视频。"],
+          ],
+        },
+      ],
+      relatedHeading: "继续准备新品首版",
+      ctaTitle: "一个在售 SKU 和它的三张同款图片都准备好了吗？",
+      ctaBody: "先生成一条低风险 8 秒试用视频，与上架素材逐项核对；商品事实保持准确后再扩展。",
+      ctaLabel: "生成新品上架首版视频",
+    },
+  },
+  "clothing-product-video-for-marketplaces": {
+    slug: "clothing-product-video-for-marketplaces",
+    parentHref: "/three-images-to-clothing-video",
+    ctaHref: "/workspace?mode=trial&preset=minimal_studio",
+    relatedSlugs: ["choose-clothing-video-aspect-ratio", "choose-clothing-video-length"],
+    imageSrc: "/demo/cases/knit-cardigan/front.webp",
+    en: {
+      metadataTitle: "Clothing product video for online marketplaces | AI Clothes Video",
+      title: "How to prepare a clothing product video for online marketplaces",
+      description: "Create an accurate clothing video master from three matched images, then adapt duration, aspect ratio, cover, and export to the current requirements of each online marketplace.",
+      eyebrow: "Seller guide · Marketplace video",
+      directAnswer: "Create one product-accurate master first, then adapt it for each marketplace's real listing placement and current rules. Do not use channel adaptation to introduce a view, detail, or product claim that the source images never proved.",
+      imageAlt: "Synthetic front product image of a sage rib-knit cardigan prepared for clean marketplace motion",
+      imageCaption: "This cardigan is a synthetic source-ready set, not a customer case or finished marketplace video. Its visible knit, neckline, buttons, and silhouette define the available product evidence.",
+      parentLabel: "See how a three-image source set defines the master video",
+      sections: [
+        {
+          heading: "Create an accurate master before adapting channels",
+          paragraphs: [
+            ["A marketplace version should start from one master that accurately represents the sellable SKU. Channel exports may change crop, cover, or duration, but they must not change garment facts."],
+            ["Treat Amazon, Etsy, and other marketplaces as destination examples. AI Clothes Video does not provide native publishing integrations or guarantee that one export meets every current platform rule."],
+          ],
+        },
+        {
+          heading: "Keep every master shot tied to source evidence",
+          paragraphs: [
+            ["The ", { href: "/three-images-to-clothing-video", label: "three-image clothing video workflow" }, " assigns front, back, and detail roles before shot selection. Unsupported views stay unavailable even when another marketplace layout would benefit from them."],
+            ["The sage cardigan shown here is a synthetic source-ready set. Its knit, neckline, buttons, front, and back are evidence; it is not a finished or approved marketplace output."],
+          ],
+          bullets: [
+            "Use the exact sellable SKU and current production version.",
+            "Keep color, trim, print, and silhouette consistent across all source images.",
+            "Remove a planned shot when no source image proves it.",
+          ],
+        },
+        {
+          heading: "Choose duration by product information",
+          paragraphs: [
+            ["Use one 8-second shot for one focused product question. Add a second, third, or fourth shot only when each contributes another supported fact that the listing needs."],
+            ["The ", { href: "/guides/choose-clothing-video-length", label: "8-, 16-, 24-, and 32-second comparison" }, " helps separate useful information from repeated motion."],
+          ],
+        },
+        {
+          heading: "Adapt aspect ratio and cover in the actual listing",
+          paragraphs: [
+            ["Preview the master in the real image gallery, mobile page, and any placement where the marketplace allows video. Protect the garment from platform controls, crop, and small thumbnail treatment."],
+            ["Use the ", { href: "/guides/choose-clothing-video-aspect-ratio", label: "clothing video aspect-ratio guide" }, " before exporting 9:16, 1:1, or 16:9 versions. Select a cover that remains truthful at the destination size."],
+          ],
+        },
+        {
+          heading: "Check current rules and review every exported version",
+          paragraphs: [
+            ["Marketplace requirements can change. Verify the current documentation for file format, duration, dimensions, audio, text, moderation, and seller eligibility immediately before publication instead of relying on a permanent checklist in this article."],
+            ["Run the ", { href: "/guides/review-clothing-video-before-publishing", label: "AI clothing video publishing checklist" }, " on every exported version from start to finish. A valid master can still be damaged by a later crop, compression, cover, or channel edit."],
+          ],
+        },
+      ],
+      relatedHeading: "Prepare an accurate marketplace first version",
+      ctaTitle: "Have one matched source set for a marketplace listing?",
+      ctaBody: "Create an 8-second master, review its product facts, then adapt the approved result to the real requirements of each destination.",
+      ctaLabel: "Create a marketplace-ready first version",
+    },
+    "zh-CN": {
+      metadataTitle: "电商平台服装商品视频制作指南｜AI Clothes Video",
+      title: "如何为电商平台准备服装商品视频？",
+      description: "用三张同款图片制作商品事实准确的服装视频母版，再按各电商平台当前要求适配时长、画幅、封面和导出版本。",
+      eyebrow: "卖家指南 · 电商平台视频",
+      directAnswer: "先制作一条商品事实准确的母版，再根据每个平台的真实商品列表位置和当前规则进行适配。渠道适配不能增加源图片从未证明的视角、细节或商品陈述。",
+      imageAlt: "为干净电商动效准备的鼠尾草绿罗纹针织开衫合成正面商品图",
+      imageCaption: "这件针织开衫是合成 source-ready 素材，不是客户案例或完成的电商平台视频。可见针织纹理、领口、纽扣和版型构成其商品证据。",
+      parentLabel: "了解三图素材组如何定义视频母版",
+      sections: [
+        {
+          heading: "先制作准确母版，再适配不同渠道",
+          paragraphs: [
+            ["电商平台版本应从一条准确代表在售 SKU 的母版开始。不同渠道可以改变裁切、封面或时长，但不能改变服装商品事实。"],
+            ["Amazon、Etsy 和其他平台只是发布目的地示例。AI Clothes Video 不提供原生发布集成，也不保证一个导出文件符合所有平台的当前规则。"],
+          ],
+        },
+        {
+          heading: "让母版中的每个镜头都对应素材证据",
+          paragraphs: [
+            ["", { href: "/three-images-to-clothing-video", label: "三张服装图生成视频流程" }, "会在选择镜头前分配正面、背面和细节角色。即使另一个平台版式需要某个视角，没有素材支持时也不能开放。"],
+            ["这里展示的鼠尾草绿针织开衫是合成 source-ready 素材。其针织纹理、领口、纽扣、正面和背面属于证据，但它不是完成或通过复核的电商平台成片。"],
+          ],
+          bullets: [
+            "使用准确在售 SKU 和当前生产版本。",
+            "保持所有源图的颜色、辅料、印花和版型一致。",
+            "没有任何图片能证明时，删除计划镜头。",
+          ],
+        },
+        {
+          heading: "根据商品信息选择时长",
+          paragraphs: [
+            ["一个 8 秒镜头只回答一个聚焦商品问题。只有第二、第三或第四个镜头能增加商品列表需要的另一项有依据事实时，才继续增加。"],
+            ["通过", { href: "/guides/choose-clothing-video-length", label: "8、16、24 与 32 秒结构对比" }, "区分有效信息和重复运动。"],
+          ],
+        },
+        {
+          heading: "在真实商品列表中适配画幅和封面",
+          paragraphs: [
+            ["在真实图片图库、移动页面和平台允许视频的其他位置预览母版，避免平台控件、裁切和小尺寸缩略图遮挡服装。"],
+            ["导出 9:16、1:1 或 16:9 前参考", { href: "/guides/choose-clothing-video-aspect-ratio", label: "服装视频画幅选择指南" }, "，并选择在目标尺寸下仍真实的封面。"],
+          ],
+        },
+        {
+          heading: "核对当前规则并完整复核每个导出版本",
+          paragraphs: [
+            ["电商平台要求会变化。发布前应实时查看文件格式、时长、尺寸、音频、文字、审核和卖家资格要求，不要依赖本文保存一套永久参数。"],
+            ["对每个导出版本从头到尾执行", { href: "/guides/review-clothing-video-before-publishing", label: "AI 服装视频发布检查清单" }, "。正确母版仍可能被后续裁切、压缩、封面或渠道编辑破坏。"],
+          ],
+        },
+      ],
+      relatedHeading: "继续准备准确的电商平台首版",
+      ctaTitle: "已经有一个电商商品列表的同款素材组了吗？",
+      ctaBody: "先生成 8 秒母版并核对商品事实，再把通过复核的结果适配到每个目的地的真实要求。",
+      ctaLabel: "生成电商平台首版视频",
     },
   },
 } as const satisfies Record<GuideSlug, GuideArticle>;

@@ -47,7 +47,7 @@ describe("ThreeImagesLandingPage", () => {
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: "Three matched clothing images. A more controllable product video.",
+        name: "Turn three matched clothing images into a more controllable product video.",
       }),
     ).toBeInTheDocument();
     expect(screen.getByText("Front product image + back image + detail image")).toBeInTheDocument();
@@ -75,7 +75,15 @@ describe("ThreeImagesLandingPage", () => {
       .toHaveAttribute("href", "/guides/choose-clothing-video-cover-image");
     expect(within(guides).getByRole("link", { name: "When should you reshoot clothing photos before making an AI video?" }))
       .toHaveAttribute("href", "/guides/when-to-reshoot-clothing-photos");
-    expect(within(guides).getAllByRole("link")).toHaveLength(12);
+    expect(within(guides).getByRole("link", { name: "How to create a clothing product video for a Shopify product page" }))
+      .toHaveAttribute("href", "/guides/ai-clothing-video-for-shopify-product-pages");
+    expect(within(guides).getByRole("link", { name: "How to create an AI clothing video for TikTok and Instagram Reels" }))
+      .toHaveAttribute("href", "/guides/ai-clothing-video-for-tiktok-reels");
+    expect(within(guides).getByRole("link", { name: "How to create a clothing product launch video from photos" }))
+      .toHaveAttribute("href", "/guides/clothing-product-launch-video-from-photos");
+    expect(within(guides).getByRole("link", { name: "How to prepare a clothing product video for online marketplaces" }))
+      .toHaveAttribute("href", "/guides/clothing-product-video-for-marketplaces");
+    expect(within(guides).getAllByRole("link")).toHaveLength(16);
     expect(container.textContent).not.toMatch(/100%|zero hallucination|any three images/i);
   });
 
@@ -85,7 +93,7 @@ describe("ThreeImagesLandingPage", () => {
 
     render(await ThreeImagesLandingPage());
 
-    expect(screen.getByRole("heading", { level: 1, name: "用三张同款服装图，生成更可控的商品视频" }))
+    expect(screen.getByRole("heading", { level: 1, name: "用三张同款服装图，生成更稳定、更可控的商品视频" }))
       .toBeInTheDocument();
     expect(screen.getByText("商品旋转（付费 Beta）")).toBeInTheDocument();
     expect(screen.getAllByRole("link", { name: "用三张图开始生成" })[0]).toHaveAttribute(
@@ -109,7 +117,15 @@ describe("ThreeImagesLandingPage", () => {
       .toHaveAttribute("href", "/zh/guides/choose-clothing-video-cover-image");
     expect(within(guides).getByRole("link", { name: "制作 AI 视频前，什么情况下应该重拍服装图？" }))
       .toHaveAttribute("href", "/zh/guides/when-to-reshoot-clothing-photos");
-    expect(within(guides).getAllByRole("link")).toHaveLength(12);
+    expect(within(guides).getByRole("link", { name: "如何用三张服装图制作 Shopify 商品页视频？" }))
+      .toHaveAttribute("href", "/zh/guides/ai-clothing-video-for-shopify-product-pages");
+    expect(within(guides).getByRole("link", { name: "如何用三张服装图制作 TikTok 和 Reels 短视频？" }))
+      .toHaveAttribute("href", "/zh/guides/ai-clothing-video-for-tiktok-reels");
+    expect(within(guides).getByRole("link", { name: "如何用商品图制作服装新品上架视频？" }))
+      .toHaveAttribute("href", "/zh/guides/clothing-product-launch-video-from-photos");
+    expect(within(guides).getByRole("link", { name: "如何为电商平台准备服装商品视频？" }))
+      .toHaveAttribute("href", "/zh/guides/clothing-product-video-for-marketplaces");
+    expect(within(guides).getAllByRole("link")).toHaveLength(16);
     expect(mocks.recordFunnelEventSafely).toHaveBeenCalledWith(
       expect.objectContaining({
         eventName: "landing_viewed",

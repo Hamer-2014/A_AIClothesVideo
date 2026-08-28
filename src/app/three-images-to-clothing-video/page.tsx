@@ -16,12 +16,12 @@ import { recordFunnelEventSafely } from "@/server/analytics/funnel-events";
 
 const pageCopy = {
   en: {
-    metadataTitle: "Three images to clothing video | AI Clothes Video",
-    metadataDescription: "Use front, back, and detail images to create a more controllable clothing product video. Learn the image protocol, shot permissions, and QA process.",
+    metadataTitle: "Three-image clothing video generator | AI Clothes Video",
+    metadataDescription: "Upload matched front, back, and detail images to create a more controllable clothing product video for product pages and social testing.",
     hero: {
       eyebrow: "AI Clothes Video · Three-image protocol",
-      title: "Three matched clothing images. A more controllable product video.",
-      body: "This is not a prompt that accepts three arbitrary images. The system identifies what each image proves, then enables only shots supported by that material.",
+      title: "Turn three matched clothing images into a more controllable product video.",
+      body: "Upload front, back, and detail images of the same garment. The system checks what each image proves, then creates product-page or social video shots supported by that material.",
       secondary: "See the real workflow",
       trialNote: "The first trial is one low-resolution, silent, watermarked 8-second video using low-risk shots only.",
       scrollLabel: "View the three-image protocol",
@@ -112,8 +112,8 @@ const pageCopy = {
     metadataDescription: "用正面、背面和细节图生成更可控的服装商品视频。系统先检查素材角色与可用边界，再选择安全镜头并完成生成后质检。",
     hero: {
       eyebrow: "AI Clothes Video · 三图生成协议",
-      title: "用三张同款服装图，生成更可控的商品视频",
-      body: "不是把三张图随便丢给模型。系统会先识别每张图提供的服装证据，再只开放有素材支持的镜头。",
+      title: "用三张同款服装图，生成更稳定、更可控的商品视频",
+      body: "上传同款服装的正面、背面和细节图。系统先检查每张图片提供的商品证据，再生成素材能够支持的商品页或社媒视频镜头。",
       secondary: "先看真实生成过程",
       trialNote: "首次试用可生成 1 条 8 秒低清、无音频、水印视频，仅开放低风险镜头。",
       scrollLabel: "查看三图协议",

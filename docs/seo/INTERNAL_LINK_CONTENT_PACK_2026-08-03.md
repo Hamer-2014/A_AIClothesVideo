@@ -1,7 +1,7 @@
 # 中英文内链内容包：服装商品图生成视频
 
 日期：2026-08-03
-最近更新：2026-08-21
+最近更新：2026-08-28
 状态：英文优先的双语页面已实现，待部署发布
 
 ## 1. 使用说明
@@ -44,7 +44,11 @@
     ├── /guides/review-clothing-video-before-publishing
     ├── /guides/choose-background-for-clothing-video
     ├── /guides/choose-clothing-video-cover-image
-    └── /guides/when-to-reshoot-clothing-photos
+    ├── /guides/when-to-reshoot-clothing-photos
+    ├── /guides/ai-clothing-video-for-shopify-product-pages
+    ├── /guides/ai-clothing-video-for-tiktok-reels
+    ├── /guides/clothing-product-launch-video-from-photos
+    └── /guides/clothing-product-video-for-marketplaces
 
 /zh                                       中文核心转化页
 └── /zh/three-images-to-clothing-video    中文主题父页面
@@ -59,14 +63,18 @@
     ├── /zh/guides/review-clothing-video-before-publishing
     ├── /zh/guides/choose-background-for-clothing-video
     ├── /zh/guides/choose-clothing-video-cover-image
-    └── /zh/guides/when-to-reshoot-clothing-photos
+    ├── /zh/guides/when-to-reshoot-clothing-photos
+    ├── /zh/guides/ai-clothing-video-for-shopify-product-pages
+    ├── /zh/guides/ai-clothing-video-for-tiktok-reels
+    ├── /zh/guides/clothing-product-launch-video-from-photos
+    └── /zh/guides/clothing-product-video-for-marketplaces
 ```
 
-12 组双语文章应同批发布，确保每篇都能获得父页面回链并拥有至少 2 个同层相关页面。代码已完成以下接入，部署时仍需逐项验收：
+16 组双语文章应同批发布，确保每篇都能获得父页面回链并拥有至少 2 个同层相关页面。代码已完成以下接入，部署时仍需逐项验收：
 
 1. `/guides` 与 `/zh/guides` 索引入口。
-2. 26 个双语索引/文章 URL 的 sitemap、canonical、title、description 和 hreflang。
-3. 英文与中文三图专题页的 12 篇文章回链。
+2. 34 个双语索引/文章 URL 的 sitemap、canonical、title、description 和 hreflang。
+3. 英文与中文三图专题页的 16 篇文章回链。
 4. 页头、移动导航和页脚的指南入口。
 5. 上线后用 Search Console 的实际查询和转化数据调整标题，不虚构搜索量。
 
@@ -324,6 +332,90 @@ English Meta Description：Decide whether a clothing photo can be re-exported or
 中文 SEO Title：制作 AI 视频前，什么情况下应该重拍服装图？｜AI Clothes Video
 中文 Meta Description：判断服装图只需重新导出或裁切，还是因为视角缺失、遮挡、冲突或商品信息不可靠而必须重拍。
 
+### 4.13 如何用三张服装图制作 Shopify 商品页视频
+
+- Target layer: Long-tail Support
+- Primary keyword: AI clothing video for Shopify product pages
+- Localized keyword: Shopify 服装商品图生成视频
+- Search intent: Tool / Decision
+- Target URL slug: /guides/ai-clothing-video-for-shopify-product-pages
+- Localized URL: /zh/guides/ai-clothing-video-for-shopify-product-pages
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/choose-clothing-video-length、/guides/choose-clothing-video-aspect-ratio、/guides/review-clothing-video-before-publishing；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 按 Shopify 商品页的真实决策路径，把三张同款素材、8 秒首测、时长、画幅和发布前核对串成可执行流程；不把商品页视频写成泛 AI 教程，也不虚构转化率或销售效果。
+- Reader stage: Decision
+- Required examples or assets: 同款正面、背面和细节素材；真实 8 秒极简棚拍工作流封面；商品页位置与画幅核对清单
+- Status: Ready，英文优先的双语页面已实现
+
+English SEO Title：AI clothing video for Shopify product pages | AI Clothes Video
+English Meta Description：Turn three matched clothing images into a product-page video. Plan a focused first version, choose its length and aspect ratio, and review garment facts before publishing on Shopify.
+中文 SEO Title：Shopify 服装商品图生成视频指南｜AI Clothes Video
+中文 Meta Description：用三张同款服装图制作 Shopify 商品页视频：规划聚焦首版、选择时长与画幅，并在发布前核对服装商品事实。
+
+### 4.14 如何用三张服装图制作 TikTok 和 Reels 短视频
+
+- Target layer: Long-tail Support
+- Primary keyword: AI clothing video for TikTok and Instagram Reels
+- Localized keyword: TikTok 和 Reels 服装商品图生成视频
+- Search intent: Tool / Decision
+- Target URL slug: /guides/ai-clothing-video-for-tiktok-reels
+- Localized URL: /zh/guides/ai-clothing-video-for-tiktok-reels
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/choose-clothing-video-aspect-ratio、/guides/choose-clothing-video-length、/guides/choose-background-for-clothing-video；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 按“开场阶段保持商品可识别、一个镜头回答一个问题、9:16 构图检查、8 秒低风险首测、真实发布位置复核”的顺序组织，不把社媒视频写成大动作或剧情广告教程。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 已通过人工复核的深酒红连衣裙 8 秒正面工作流封面；竖屏安全区域检查；真实发布草稿预览
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：AI clothing video for TikTok and Instagram Reels | AI Clothes Video
+English Meta Description：Plan a clothing video for TikTok or Instagram Reels from three matched product images. Keep the garment recognizable, test one 8-second shot, protect vertical crops, and review the real post preview.
+中文 SEO Title：TikTok 和 Reels 服装商品图生成视频指南｜AI Clothes Video
+中文 Meta Description：用三张同款商品图规划 TikTok 或 Instagram Reels 服装视频：保持商品可识别，先测试一个 8 秒镜头，保护竖屏构图并检查真实发布预览。
+
+### 4.15 如何用商品图制作服装新品上架视频
+
+- Target layer: Long-tail Support
+- Primary keyword: clothing product launch video from photos
+- Localized keyword: 服装新品商品图生成上架视频
+- Search intent: How-to / Decision
+- Target URL slug: /guides/clothing-product-launch-video-from-photos
+- Localized URL: /zh/guides/clothing-product-launch-video-from-photos
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/check-clothing-images-match、/guides/plan-clothing-video-shots、/guides/when-to-reshoot-clothing-photos；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 把新品上架拆成“确认在售版本、核对三图、定义首个买家问题、生成 8 秒首版、核对后再扩展”五步，避免在商品事实尚未冻结时批量生成视频。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 钴蓝结构化西装正面、背面和细节合成素材；商品事实冻结清单；首版视频核对步骤
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：Clothing product launch video from photos | AI Clothes Video
+English Meta Description：Prepare a clothing product launch video from matched photos. Freeze the sellable SKU, verify front, back, and detail evidence, test one 8-second shot, and review the listing before launch.
+中文 SEO Title：服装新品商品图生成上架视频指南｜AI Clothes Video
+中文 Meta Description：用同款商品图准备服装新品上架视频：确认实际在售 SKU，核对正面、背面和细节证据，测试一个 8 秒镜头，并在上线前检查真实商品页。
+
+### 4.16 如何为电商平台准备服装商品视频
+
+- Target layer: Long-tail Support
+- Primary keyword: clothing product video for online marketplaces
+- Localized keyword: 电商平台服装商品视频制作
+- Search intent: Tool / Comparison / Decision
+- Target URL slug: /guides/clothing-product-video-for-marketplaces
+- Localized URL: /zh/guides/clothing-product-video-for-marketplaces
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/choose-clothing-video-aspect-ratio、/guides/choose-clothing-video-length、/guides/review-clothing-video-before-publishing；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 提供“一个商品事实准确的母版 + 每个平台按当前规则重新预览和导出”的方法，明确 Amazon、Etsy 等平台只是使用场景示例，不暗示集成或永久规格。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 鼠尾草绿罗纹针织开衫正面、背面和细节合成素材；母版与渠道版本对照；发布前规则核对清单
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：Clothing product video for online marketplaces | AI Clothes Video
+English Meta Description：Create an accurate clothing video master from three matched images, then adapt duration, aspect ratio, cover, and export to the current requirements of each online marketplace.
+中文 SEO Title：电商平台服装商品视频制作指南｜AI Clothes Video
+中文 Meta Description：用三张同款图片制作商品事实准确的服装视频母版，再按各电商平台当前要求适配时长、画幅、封面和导出版本。
+
 ---
 
 ## 5. 文章成稿一：没有背面图可以生成服装视频吗？
@@ -555,9 +647,9 @@ AI Clothes Video 会在生成后进行抽帧质检，但自动检查不能消除
 
 ## 8. 发布验收清单
 
-- [ ] 24 个双语文章 URL 均可访问，并返回独立页面内容。
-- [ ] `/guides` 与 `/zh/guides` 索引页能发现全部 12 篇文章。
-- [ ] 英文与中文三图专题页均向下链接 12 篇文章。
+- [ ] 32 个双语文章 URL 均可访问，并返回独立页面内容。
+- [ ] `/guides` 与 `/zh/guides` 索引页能发现全部 16 篇文章。
+- [ ] 英文与中文三图专题页均向下链接 16 篇文章。
 - [ ] 每篇文章都有父页面链接、至少 2 个相关页面链接和工作台 CTA。
 - [ ] 文章之间的计划链接没有 404。
 - [ ] title、description、canonical 和 sitemap 已更新。
