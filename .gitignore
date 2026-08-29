@@ -16,6 +16,10 @@ dist/
 output/imagegen/
 .tmp/
 
+# local marketing operations
+docs/marketing/backlink-campaign-2026-08-24.md
+docs/marketing/backlink-product-facts.md
+
 # env
 .env
 .env*.local
