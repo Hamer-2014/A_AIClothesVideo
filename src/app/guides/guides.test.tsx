@@ -47,7 +47,7 @@ describe("bilingual guide pages", () => {
     vi.clearAllMocks();
   });
 
-  it("publishes an English-first guide index with sixteen discoverable articles", async () => {
+  it("publishes an English-first guide index with nineteen discoverable articles", async () => {
     render(await GuidesIndexPage());
 
     expect(
@@ -88,6 +88,12 @@ describe("bilingual guide pages", () => {
       .toHaveAttribute("href", "/guides/clothing-product-launch-video-from-photos");
     expect(screen.getByRole("link", { name: "How to prepare a clothing product video for online marketplaces" }))
       .toHaveAttribute("href", "/guides/clothing-product-video-for-marketplaces");
+    expect(screen.getByRole("link", { name: "AI clothing video vs traditional product video production" }))
+      .toHaveAttribute("href", "/guides/ai-clothing-video-vs-traditional-production");
+    expect(screen.getByRole("link", { name: "Clothing product video vs image carousel: what should each show?" }))
+      .toHaveAttribute("href", "/guides/clothing-product-video-vs-image-carousel");
+    expect(screen.getByRole("link", { name: "When should you not use AI clothing video?" }))
+      .toHaveAttribute("href", "/guides/when-not-to-use-ai-clothing-video");
     expect(screen.getByRole("link", { name: "Start with the three-image workflow" }))
       .toHaveAttribute("href", "/three-images-to-clothing-video");
   });
@@ -123,6 +129,12 @@ describe("bilingual guide pages", () => {
       .toHaveAttribute("href", "/zh/guides/clothing-product-launch-video-from-photos");
     expect(screen.getByRole("link", { name: "如何为电商平台准备服装商品视频？" }))
       .toHaveAttribute("href", "/zh/guides/clothing-product-video-for-marketplaces");
+    expect(screen.getByRole("link", { name: "AI 服装视频和传统商品视频拍摄怎么选？" }))
+      .toHaveAttribute("href", "/zh/guides/ai-clothing-video-vs-traditional-production");
+    expect(screen.getByRole("link", { name: "服装商品视频和图片轮播分别应该展示什么？" }))
+      .toHaveAttribute("href", "/zh/guides/clothing-product-video-vs-image-carousel");
+    expect(screen.getByRole("link", { name: "什么情况下不应该使用 AI 服装视频？" }))
+      .toHaveAttribute("href", "/zh/guides/when-not-to-use-ai-clothing-video");
     expect(screen.getByRole("link", { name: "先了解三图生成流程" }))
       .toHaveAttribute("href", "/zh/three-images-to-clothing-video");
   });
@@ -212,6 +224,9 @@ describe("bilingual guide pages", () => {
       { slug: "ai-clothing-video-for-tiktok-reels" },
       { slug: "clothing-product-launch-video-from-photos" },
       { slug: "clothing-product-video-for-marketplaces" },
+      { slug: "ai-clothing-video-vs-traditional-production" },
+      { slug: "clothing-product-video-vs-image-carousel" },
+      { slug: "when-not-to-use-ai-clothing-video" },
     ]);
 
     expect(await generateIndexMetadata()).toMatchObject({

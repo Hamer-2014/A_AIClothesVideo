@@ -1,5 +1,10 @@
 import type { SiteLocale } from "@/lib/i18n/config";
 
+import {
+  decisionGuideArticles,
+  decisionGuideSlugs,
+} from "./decision-guides";
+
 export const guideSlugs = [
   "clothing-video-without-back-image",
   "choose-clothing-video-length",
@@ -17,6 +22,7 @@ export const guideSlugs = [
   "ai-clothing-video-for-tiktok-reels",
   "clothing-product-launch-video-from-photos",
   "clothing-product-video-for-marketplaces",
+  ...decisionGuideSlugs,
 ] as const;
 
 export type GuideSlug = (typeof guideSlugs)[number];
@@ -2405,6 +2411,7 @@ export const guideArticles = {
       ctaLabel: "生成电商平台首版视频",
     },
   },
+  ...decisionGuideArticles,
 } as const satisfies Record<GuideSlug, GuideArticle>;
 
 export function isGuideSlug(value: string): value is GuideSlug {

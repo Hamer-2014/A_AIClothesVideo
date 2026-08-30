@@ -83,7 +83,13 @@ describe("ThreeImagesLandingPage", () => {
       .toHaveAttribute("href", "/guides/clothing-product-launch-video-from-photos");
     expect(within(guides).getByRole("link", { name: "How to prepare a clothing product video for online marketplaces" }))
       .toHaveAttribute("href", "/guides/clothing-product-video-for-marketplaces");
-    expect(within(guides).getAllByRole("link")).toHaveLength(16);
+    expect(within(guides).getByRole("link", { name: "AI clothing video vs traditional product video production" }))
+      .toHaveAttribute("href", "/guides/ai-clothing-video-vs-traditional-production");
+    expect(within(guides).getByRole("link", { name: "Clothing product video vs image carousel: what should each show?" }))
+      .toHaveAttribute("href", "/guides/clothing-product-video-vs-image-carousel");
+    expect(within(guides).getByRole("link", { name: "When should you not use AI clothing video?" }))
+      .toHaveAttribute("href", "/guides/when-not-to-use-ai-clothing-video");
+    expect(within(guides).getAllByRole("link")).toHaveLength(19);
     expect(container.textContent).not.toMatch(/100%|zero hallucination|any three images/i);
   });
 
@@ -125,7 +131,13 @@ describe("ThreeImagesLandingPage", () => {
       .toHaveAttribute("href", "/zh/guides/clothing-product-launch-video-from-photos");
     expect(within(guides).getByRole("link", { name: "如何为电商平台准备服装商品视频？" }))
       .toHaveAttribute("href", "/zh/guides/clothing-product-video-for-marketplaces");
-    expect(within(guides).getAllByRole("link")).toHaveLength(16);
+    expect(within(guides).getByRole("link", { name: "AI 服装视频和传统商品视频拍摄怎么选？" }))
+      .toHaveAttribute("href", "/zh/guides/ai-clothing-video-vs-traditional-production");
+    expect(within(guides).getByRole("link", { name: "服装商品视频和图片轮播分别应该展示什么？" }))
+      .toHaveAttribute("href", "/zh/guides/clothing-product-video-vs-image-carousel");
+    expect(within(guides).getByRole("link", { name: "什么情况下不应该使用 AI 服装视频？" }))
+      .toHaveAttribute("href", "/zh/guides/when-not-to-use-ai-clothing-video");
+    expect(within(guides).getAllByRole("link")).toHaveLength(19);
     expect(mocks.recordFunnelEventSafely).toHaveBeenCalledWith(
       expect.objectContaining({
         eventName: "landing_viewed",

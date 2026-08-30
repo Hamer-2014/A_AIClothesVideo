@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { guideArticles, guideSlugs } from "./catalog";
 
 describe("guide catalog", () => {
-  it("publishes sixteen complete English-first bilingual guides", () => {
+  it("publishes nineteen complete English-first bilingual guides", () => {
     expect(guideSlugs).toEqual([
       "clothing-video-without-back-image",
       "choose-clothing-video-length",
@@ -21,6 +21,9 @@ describe("guide catalog", () => {
       "ai-clothing-video-for-tiktok-reels",
       "clothing-product-launch-video-from-photos",
       "clothing-product-video-for-marketplaces",
+      "ai-clothing-video-vs-traditional-production",
+      "clothing-product-video-vs-image-carousel",
+      "when-not-to-use-ai-clothing-video",
     ]);
 
     for (const slug of guideSlugs) {

@@ -1,14 +1,14 @@
 # 中英文内链内容包：服装商品图生成视频
 
 日期：2026-08-03
-最近更新：2026-08-28
+最近更新：2026-08-30
 状态：英文优先的双语页面已实现，待部署发布
 
 ## 1. 使用说明
 
 本内容包面向已有服装商品图、但缺少商品视频素材的跨境与独立站卖家。英文版是优先市场内容，发布在 `/guides/*`；中文版是语义对应的本地化内容，发布在 `/zh/guides/*`。文章采用“先解决具体问题，再自然引导使用工具”的写法，不使用未经验证的效率、成本、成功率或转化率承诺。
 
-双语正文、指南索引、动态文章路由、页头、移动导航、页脚、三图父页面回链和 sitemap 条目已实现。生产内容源位于 `src/lib/guides/catalog.ts`；本文保留 Content Brief、中文原始成稿和发布验收依据，不作为运行时内容源。
+双语正文、指南索引、动态文章路由、页头、移动导航、页脚、三图父页面回链和 sitemap 条目已实现。生产内容源位于 `src/lib/guides/catalog.ts` 与 `src/lib/guides/decision-guides.ts`；本文保留 Content Brief、中文原始成稿和发布验收依据，不作为运行时内容源。
 
 ## 2. 现有页面盘点
 
@@ -48,7 +48,10 @@
     ├── /guides/ai-clothing-video-for-shopify-product-pages
     ├── /guides/ai-clothing-video-for-tiktok-reels
     ├── /guides/clothing-product-launch-video-from-photos
-    └── /guides/clothing-product-video-for-marketplaces
+    ├── /guides/clothing-product-video-for-marketplaces
+    ├── /guides/ai-clothing-video-vs-traditional-production
+    ├── /guides/clothing-product-video-vs-image-carousel
+    └── /guides/when-not-to-use-ai-clothing-video
 
 /zh                                       中文核心转化页
 └── /zh/three-images-to-clothing-video    中文主题父页面
@@ -67,14 +70,17 @@
     ├── /zh/guides/ai-clothing-video-for-shopify-product-pages
     ├── /zh/guides/ai-clothing-video-for-tiktok-reels
     ├── /zh/guides/clothing-product-launch-video-from-photos
-    └── /zh/guides/clothing-product-video-for-marketplaces
+    ├── /zh/guides/clothing-product-video-for-marketplaces
+    ├── /zh/guides/ai-clothing-video-vs-traditional-production
+    ├── /zh/guides/clothing-product-video-vs-image-carousel
+    └── /zh/guides/when-not-to-use-ai-clothing-video
 ```
 
-16 组双语文章应同批发布，确保每篇都能获得父页面回链并拥有至少 2 个同层相关页面。代码已完成以下接入，部署时仍需逐项验收：
+19 组双语文章应同批发布，确保每篇都能获得父页面回链并拥有至少 2 个同层相关页面。代码已完成以下接入，部署时仍需逐项验收：
 
 1. `/guides` 与 `/zh/guides` 索引入口。
-2. 34 个双语索引/文章 URL 的 sitemap、canonical、title、description 和 hreflang。
-3. 英文与中文三图专题页的 16 篇文章回链。
+2. 40 个双语索引/文章 URL 的 sitemap、canonical、title、description 和 hreflang。
+3. 英文与中文三图专题页的 19 篇文章回链。
 4. 页头、移动导航和页脚的指南入口。
 5. 上线后用 Search Console 的实际查询和转化数据调整标题，不虚构搜索量。
 
@@ -416,6 +422,69 @@ English Meta Description：Create an accurate clothing video master from three m
 中文 SEO Title：电商平台服装商品视频制作指南｜AI Clothes Video
 中文 Meta Description：用三张同款图片制作商品事实准确的服装视频母版，再按各电商平台当前要求适配时长、画幅、封面和导出版本。
 
+### 4.17 AI 服装视频和传统商品视频拍摄怎么选
+
+- Target layer: Long-tail Support
+- Primary keyword: AI clothing video vs traditional product video production
+- Localized keyword: AI 服装视频和传统商品视频拍摄怎么选
+- Search intent: Comparison / Decision
+- Target URL slug: /guides/ai-clothing-video-vs-traditional-production
+- Localized URL: /zh/guides/ai-clothing-video-vs-traditional-production
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/model-mannequin-flat-lay-for-ai-video、/guides/plan-clothing-video-shots、/guides/review-clothing-video-before-publishing；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 用素材证据、动作复杂度、商品精度、场景控制、可重复性和人工复核责任形成决策矩阵；明确 AI、传统拍摄和混合流程各自适用边界。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 通过复核的深酒红连衣裙 8 秒工作流封面；制作方式决策矩阵
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：AI clothing video vs traditional product video production | AI Clothes Video
+English Meta Description：Compare AI clothing video with traditional product video production by source evidence, motion complexity, product precision, scene control, repeatability, and human review responsibility.
+中文 SEO Title：AI 服装视频和传统商品视频拍摄对比｜AI Clothes Video
+中文 Meta Description：从素材证据、动作复杂度、商品精度、场景控制、可重复性和人工复核责任，对比 AI 服装视频与传统商品视频制作。
+
+### 4.18 服装商品视频和图片轮播分别应该展示什么
+
+- Target layer: Long-tail Support
+- Primary keyword: clothing product video vs image carousel
+- Localized keyword: 服装商品视频和图片轮播怎么选
+- Search intent: Comparison / Decision
+- Target URL slug: /guides/clothing-product-video-vs-image-carousel
+- Localized URL: /zh/guides/clothing-product-video-vs-image-carousel
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/ai-clothing-video-for-shopify-product-pages、/guides/choose-clothing-video-aspect-ratio、/guides/choose-clothing-video-cover-image；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；中文 /zh/workspace?mode=trial&preset=minimal_studio
+- Unique value: 按商品事实检查、运动连续性、细节可停留性、移动端裁切和加载位置判断图片与视频的职责，推荐组合而非替代，不虚构转化优势。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 深酒红连衣裙正面商品图；图片与视频职责对照表
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：Clothing product video vs image carousel | AI Clothes Video
+English Meta Description：Compare clothing product video with an image carousel by product inspection, motion continuity, detail dwell time, mobile crop, cover, and placement. Use each medium for a distinct buyer question.
+中文 SEO Title：服装商品视频与图片轮播对比｜AI Clothes Video
+中文 Meta Description：从商品检查、运动连续性、细节停留、移动端裁切、封面和展示位置，对比服装商品视频与图片轮播，让两种媒介回答不同买家问题。
+
+### 4.19 什么情况下不应该使用 AI 服装视频
+
+- Target layer: Long-tail Support
+- Primary keyword: when not to use AI clothing video
+- Localized keyword: 什么情况下不适合使用 AI 服装视频
+- Search intent: Decision / Problem-solving
+- Target URL slug: /guides/when-not-to-use-ai-clothing-video
+- Localized URL: /zh/guides/when-not-to-use-ai-clothing-video
+- Parent page: /three-images-to-clothing-video；中文 /zh/three-images-to-clothing-video
+- Related pages: /guides/why-ai-clothing-videos-deform、/guides/when-to-reshoot-clothing-photos、/guides/review-clothing-video-before-publishing；均有 /zh 对应页
+- CTA target: /workspace?mode=trial&preset=minimal_studio；只有素材和需求通过适用性检查时才作为下一步
+- Unique value: 给出明确停止条件，并允许结论是不要生成；只有风险可控、素材充分且能够完成人工复核的需求才进入 8 秒试用。
+- Reader stage: Consideration / Decision
+- Required examples or assets: 钴蓝西装细节素材；适用性停止条件清单
+- Status: Ready，英文优先的双语页面已实现，待部署发布
+
+English SEO Title：When not to use AI clothing video | AI Clothes Video
+English Meta Description：Use explicit stop conditions for AI clothing video: missing or conflicting evidence, exact complex performance, zero-tolerance product details, unclear rights, or no final human review.
+中文 SEO Title：什么情况下不应使用 AI 服装视频？｜AI Clothes Video
+中文 Meta Description：用明确停止条件判断 AI 服装视频是否适用：素材缺失或冲突、精确复杂表演、关键商品细节零容错、授权不清或无法完成最终人工复核。
+
 ---
 
 ## 5. 文章成稿一：没有背面图可以生成服装视频吗？
@@ -647,9 +716,9 @@ AI Clothes Video 会在生成后进行抽帧质检，但自动检查不能消除
 
 ## 8. 发布验收清单
 
-- [ ] 32 个双语文章 URL 均可访问，并返回独立页面内容。
-- [ ] `/guides` 与 `/zh/guides` 索引页能发现全部 16 篇文章。
-- [ ] 英文与中文三图专题页均向下链接 16 篇文章。
+- [ ] 38 个双语文章 URL 均可访问，并返回独立页面内容。
+- [ ] `/guides` 与 `/zh/guides` 索引页能发现全部 19 篇文章。
+- [ ] 英文与中文三图专题页均向下链接 19 篇文章。
 - [ ] 每篇文章都有父页面链接、至少 2 个相关页面链接和工作台 CTA。
 - [ ] 文章之间的计划链接没有 404。
 - [ ] title、description、canonical 和 sitemap 已更新。
