@@ -1,0 +1,10 @@
+aiclothesvideo.com {
+	encode zstd gzip
+	@private path /api/health/ready /api/health/ready/*
+	respond @private 404
+	import /srv/apps/aiclothesvideo/proxy/upstream.caddy
+}
+
+www.aiclothesvideo.com {
+	redir https://aiclothesvideo.com{uri} permanent
+}
