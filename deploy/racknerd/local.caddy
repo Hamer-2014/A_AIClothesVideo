@@ -1,0 +1,9 @@
+http://127.0.0.1:9081 {
+	bind 127.0.0.1
+	handle /api/health/ready {
+		import /srv/apps/aiclothesvideo/proxy/upstream.caddy
+	}
+	handle {
+		respond 404
+	}
+}

@@ -1,0 +1,42 @@
+services:
+  app:
+    image: ${APP_IMAGE:?image digest required}
+    restart: unless-stopped
+    init: true
+    mem_limit: 1g
+    memswap_limit: 1g
+    cpus: "1.0"
+    pids_limit: 200
+    env_file:
+      - path: /srv/apps/aiclothesvideo/config/app.env
+        format: raw
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      APP_REVISION: ${APP_REVISION:?commit required}
+      DEPLOYMENT_SLOT: ${SLOT:?slot required}
+    ports:
+      - "127.0.0.1:${APP_PORT:?loopback port required}:3000"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,noexec,size=64m,uid=1000,gid=1000
+      - /app/.next/cache:rw,nosuid,noexec,size=128m,uid=1000,gid=1000
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 60s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/health/ready',{signal:AbortSignal.timeout(4500)}).then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3

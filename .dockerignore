@@ -1,0 +1,17 @@
+**
+!package.json
+!pnpm-lock.yaml
+!next.config.ts
+!next-env.d.ts
+!tsconfig.json
+!postcss.config.mjs
+!tailwind.config.ts
+!src/
+!src/**
+!public/
+!public/**
+**/.env*
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
